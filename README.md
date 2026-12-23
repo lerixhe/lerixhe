@@ -1,5 +1,7 @@
 # Lerix
 
+![visitors](https://komarev.com/ghpvc/?username=lerixhe&label=visitors&color=0e75b6&style=flat)
+
 <picture>
   <img align="right" src="https://github.com/lerixhe.png" alt="Lerix 的头像" height="170">
 </picture>
